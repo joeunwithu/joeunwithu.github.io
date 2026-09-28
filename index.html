@@ -154,6 +154,7 @@
     font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;
   }
   .status.review{background:#F1EEE6;color:#7A6A45;}
+  .status.pending{background:#F1EEE6;color:#7A6A45;}
   .toptier{display:inline-block;margin-top:7px;padding:2px 9px;border-radius:999px;
     background:#E5484D;color:#fff;font-weight:600;
     font-size:.62rem;letter-spacing:.07em;text-transform:uppercase;
@@ -163,12 +164,17 @@
   .pub-body .authors{font-size:.95rem;color:var(--ink-soft);margin:.3rem 0 0;}
   .pub-body .authors .me{color:var(--ink);font-weight:600;}
   .pub-links{margin-top:.55rem;display:flex;gap:8px;flex-wrap:wrap;}
-  .pub-links a{
+  .pub-links a,
+  .pub-links .a-like{
     font-family:var(--mono);font-size:.7rem;letter-spacing:.04em;
     padding:3px 9px;border:1px solid var(--line);border-radius:6px;
     color:var(--ink);
   }
   .pub-links a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none;}
+
+  /* ---------- patents ---------- */
+  .pub-body .title-kr{font-size:.9rem;color:var(--ink-soft);margin:.2rem 0 0;}
+  .pub-body .assignee{font-family:var(--mono);font-size:.7rem;color:var(--ink-soft);margin:.25rem 0 0;}
 
   /* ---------- education ---------- */
   .edu{display:grid;gap:20px;}
@@ -417,6 +423,7 @@
   [data-theme="dark"] .stage{background:linear-gradient(180deg,#1a2436,#131b2b);}
   [data-theme="dark"] .xp{background:#1c2740;}
   [data-theme="dark"] .status.review{background:#2a2a1f;color:#d8c98f;}
+  [data-theme="dark"] .status.pending{background:#2a2a1f;color:#d8c98f;}
   [data-theme="dark"] .thread:hover{border-color:#3a496a;box-shadow:0 12px 30px -22px rgba(0,0,0,.6);}
   [data-theme="dark"] .portrait{box-shadow:0 22px 52px -20px rgba(0,0,0,.6);}
   [data-theme="dark"] .catcard{background:var(--card);}
@@ -443,6 +450,7 @@
       <a href="#about">About</a>
       <a href="#research">Research</a>
       <a href="#publications">Publications</a>
+      <a href="#patents">Patents</a>
       <a href="#education">Education</a>
       <a href="#highlights">Highlights</a>
       <a href="#talks">Talks</a>
@@ -657,6 +665,47 @@
       <div class="pub-body">
         <div class="title">A Watermark Hiding Framework for Large Language Models</div>
         <p class="authors"><span class="me">Jo Eun Kim</span>, Seung Hyun Cho, Young-Sik Kim, Dongsup Jin</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- ================= PATENTS ================= -->
+  <section id="patents">
+    <div class="sec-head"><h2>Patents</h2><span class="sec-tag">applications</span></div>
+
+    <article class="pub">
+      <div class="pub-meta">
+        <span class="venue">KR · PCT</span><br>
+        <span class="yr">Filed Sep 2025</span><br>
+        <span class="status pending">Pending</span>
+      </div>
+      <div class="pub-body">
+        <div class="title">Robust Text Watermarking Insertion and Detection System and Method Using Error Correction Code</div>
+        <p class="title-kr" lang="ko">오류 정정 부호를 활용한 강인한 텍스트 워터마킹 삽입 및 탐지 시스템 및 방법</p>
+        <p class="authors"><span class="me">Joeun Kim</span>, Young-Sik Kim, Dongsup Jin</p>
+        <p class="assignee">DGIST · University of Ulsan</p>
+        <div class="pub-links">
+          <!-- 공개(약 2027-03) 후 KIPRIS / WIPO Patentscope 링크가 생기면 <span>을 <a href target="_blank" rel="noopener">로 교체 -->
+          <span class="a-like">KR 10-2025-0139624</span>
+          <span class="a-like">PCT/KR2026/003336</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="pub">
+      <div class="pub-meta">
+        <span class="venue">KR</span><br>
+        <span class="yr">Filed Dec 2025</span><br>
+        <span class="status pending">Pending</span>
+      </div>
+      <div class="pub-body">
+        <div class="title">Text Watermark Insertion and Detection System and Method Using Dynamic Bias</div>
+        <p class="title-kr" lang="ko">동적 바이어스를 적용한 텍스트 워터마크 삽입 및 탐지 시스템 및 방법</p>
+        <p class="authors">Young-Sik Kim, <span class="me">Joeun Kim</span></p>
+        <p class="assignee">DGIST</p>
+        <div class="pub-links">
+          <span class="a-like">KR 10-2025-0216321</span>
+        </div>
       </div>
     </article>
   </section>
